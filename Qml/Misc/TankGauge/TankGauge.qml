@@ -1,6 +1,6 @@
 import "../../Misc/Util"
 
-import QtQuick 2.0
+import QtQuick
 
 Item {
     width: 2 * radius

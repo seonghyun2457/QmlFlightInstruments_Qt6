@@ -124,5 +124,6 @@
         <file>Resources/Images/vsi/vsi_face.svg</file>
         <file>Resources/Images/vsi/vsi_hand.svg</file>
         <file>Resources/Images/LICENSE</file>
+        <file>Qml/Misc/Util/CircularGauge.qml</file>
     </qresource>
 </RCC>

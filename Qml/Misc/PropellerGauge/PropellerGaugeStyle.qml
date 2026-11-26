@@ -1,12 +1,11 @@
 import "../../Misc/Util"
 
-import QtQuick 2.15
-import QtGraphicalEffects 1.0
-import QtQuick.Extras 1.4
-import QtQuick.Controls.Styles 1.4
+import QtQuick
 
-CircularGaugeStyle {
-    id: style
+// Qt 6: CircularGaugeStyle no longer exists, so this file is now the complete
+// gauge (CircularGauge from Misc/Util) with the propeller look applied.
+CircularGauge {
+    id: root
     minimumValueAngle: -126
     maximumValueAngle: 126
     tickmarkStepSize: 500
@@ -22,15 +21,15 @@ CircularGaugeStyle {
     tickmark: Rectangle {
         color: "#ffffff"
         width: 3 / 90 * outerRadius
-        height: style.tickmarkHeight
+        height: root.tickmarkHeight
         radius: 3 / 90 * outerRadius
         antialiasing: true
     }
 
     minorTickmark: Rectangle {
-        color: styleData.value === 2700 ? "#e30000" : "#ffffff"
-        width: styleData.value === 2700 ? 3 / 90 * outerRadius : 1.5 / 90 * outerRadius
-        height: styleData.value === 2700 ? style.tickmarkHeight : style.minorTickmarkHeight
+        color: modelData === 2700 ? "#e30000" : "#ffffff"
+        width: modelData === 2700 ? 3 / 90 * outerRadius : 1.5 / 90 * outerRadius
+        height: modelData === 2700 ? root.tickmarkHeight : root.minorTickmarkHeight
         radius: 3 / 90 * outerRadius
         antialiasing: true
     }
@@ -38,7 +37,7 @@ CircularGaugeStyle {
     tickmarkLabel: Text {
         font.family: "Century Gothic"
         font.pixelSize: Math.max(6, outerRadius * 0.15)
-        text: styleData.value / 100
+        text: modelData / 100
         antialiasing: true
         color: "#ffffff"
         font.weight: Font.Black
@@ -71,7 +70,7 @@ CircularGaugeStyle {
                     context.reset()
                     context.lineWidth = 7 / 90 * outerRadius
                     context.beginPath()
-                    context.arc(outerRadius, outerRadius, outerRadius - tickmarkInset - 0.5 * style.minorTickmarkHeight,
+                    context.arc(outerRadius, outerRadius, outerRadius - tickmarkInset - 0.5 * root.minorTickmarkHeight,
                                 (valueToAngle(2100) - 90) * Math.PI / 180.0, (valueToAngle(2700) - 90) * Math.PI / 180.0)
                     context.strokeStyle = "#00c300"
                     context.stroke()

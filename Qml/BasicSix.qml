@@ -1,8 +1,8 @@
 import "BasicSix"
 
-import QtQuick 2.15
-import QtQuick.Window 2.15
-import QtQuick.Layouts 1.0
+import QtQuick
+import QtQuick.Window
+import QtQuick.Layouts
 
 Window {
     id: window

@@ -1,7 +1,6 @@
 import "../../Misc/Util"
 
-import QtQuick 2.15
-import QtQuick.Extras 1.4
+import QtQuick
 
 Item {
     property double radius: 300
@@ -10,7 +9,7 @@ Item {
     width: 2 * radius
     height: 2 * radius
 
-    CircularGauge {
+    PropellerGaugeStyle {
         width: 2 * parent.radius
         height: 2 * parent.radius
         anchors.centerIn: parent
@@ -19,7 +18,6 @@ Item {
         maximumValue: 3500
         stepSize: 1
         value: rpm
-        style: PropellerGaugeStyle {}
     }
 
     CustomImage {
