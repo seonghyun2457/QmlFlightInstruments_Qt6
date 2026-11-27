@@ -14,7 +14,8 @@ int main(int argc, char *argv[])
 
     QQmlApplicationEngine engine;
 
-    const QUrl url1(QStringLiteral("qrc:/Qml/BasicSix.qml"));
+    const QUrl url1(QStringLiteral("qrc:/qt/qml/QmlFlightInstruments/Qml/BasicSix.qml"));
+
     QObject::connect(
         &engine,
         &QQmlApplicationEngine::objectCreated,
@@ -25,7 +26,7 @@ int main(int argc, char *argv[])
         },
         Qt::QueuedConnection);
 
-    const QUrl url2(QStringLiteral("qrc:/Qml/EFIS.qml"));
+    const QUrl url2(QStringLiteral("qrc:/qt/qml/QmlFlightInstruments/Qml/EFIS.qml"));
     QObject::connect(
         &engine,
         &QQmlApplicationEngine::objectCreated,
@@ -36,7 +37,7 @@ int main(int argc, char *argv[])
         },
         Qt::QueuedConnection);
 
-    const QUrl url3(QStringLiteral("qrc:/Qml/Misc.qml"));
+    const QUrl url3(QStringLiteral("qrc:/qt/qml/QmlFlightInstruments/Qml/Misc.qml"));
     QObject::connect(
         &engine,
         &QQmlApplicationEngine::objectCreated,
