@@ -6,8 +6,10 @@
 class PrimaryFlightData : public QObject
 {
     Q_OBJECT
+    Q_DISABLE_COPY_MOVE(PrimaryFlightData)
 public:
     explicit PrimaryFlightData(QObject *parent = nullptr);
+    virtual ~PrimaryFlightData() override = default;
 
     /** Flight mode enum. */
     enum class FlightMode {
@@ -59,130 +61,130 @@ public:
         FROM     ///<
     };
 
-    double angleOfAttack() const;
+    inline double getAngleOfAttack() const { return mAngleOfAttack; }
     void setAngleOfAttack(double newAngleOfAttack);
 
-    double angleOfSideSlip() const;
+    inline double getAngleOfSideSlip() const { return mAngleOfSideSlip; }
     void setAngleOfSideSlip(double newAngleOfSideSlip);
 
-    double roll() const;
+    inline double getRoll() const { return mRoll; }
     void setRoll(double newRoll);
 
-    double pitch() const;
+    inline double getPitch() const { return mPitch; }
     void setPitch(double newPitch);
 
-    double heading() const;
+    inline double getHeading() const { return mHeading; }
     void setHeading(double newHeading);
 
-    double slipSkid() const;
+    inline double getSlipSkid() const { return mSlipSkid; }
     void setSlipSkid(double newSlipSkid);
 
-    double turnRate() const;
+    inline double getTurnRate() const { return mTurnRate; }
     void setTurnRate(double newTurnRate);
 
-    double airspeed() const;
+    inline double getAirspeed() const { return mAirspeed; }
     void setAirspeed(double newAirspeed);
 
-    double machNumber() const;
+    inline double getMachNumber() const { return mMachNumber; }
     void setMachNumber(double newMachNumber);
 
-    double altitude() const;
+    inline double getAltitude() const { return mAltitude; }
     void setAltitude(double newAltitude);
 
-    double pressure() const;
+    inline double getPressure() const { return mPressure; }
     void setPressure(double newPressure);
 
-    double climbRate() const;
+    inline double getClimbRate() const { return mClimbRate; }
     void setClimbRate(double newClimbRate);
 
-    double ilsLOC() const;
+    inline double getIlsLOC() const {return mIlsLOC; }
     void setIlsLOC(double newIlsLOC);
 
-    double ilsGS() const;
+    inline double getIlsGS() const { return mIlsGS; }
     void setIlsGS(double newIlsGS);
 
-    double fdRoll() const;
+    inline double getFdRoll() const { return mFdRoll; }
     void setFdRoll(double newFdRoll);
 
-    double fdPitch() const;
+    inline double getFdPitch() const { return mFdPitch; }
     void setFdPitch(double newFdPitch);
 
-    double altitudeBug() const;
+    inline double getAltitudeBug() const { return mAltitudeBug; }
     void setAltitudeBug(double newAltitudeBug);
 
-    double airspeedBug() const;
+    inline double getAirspeedBug() const { return mAirspeedBug; }
     void setAirspeedBug(double newAirspeedBug);
 
-    double headingBug() const;
+    inline double getHeadingBug() const { return mHeadingBug; }
     void setHeadingBug(double newHeadingBug);
 
-    double course() const;
+    inline double getCourse() const { return mCourse; }
     void setCourse(double newCourse);
 
-    double vorDeviation() const;
+    inline double getVorDeviation() const { return mVorDeviation; }
     void setVorDeviation(double newVorDeviation);
 
-    double bearing() const;
+    inline double getBearing() const {return mBearing; }
     void setBearing(double newBearing);
 
-    double dmeDistance() const;
+    inline double getDmeDistance() const { return mDmeDistance; }
     void setDmeDistance(double newDmeDistance);
 
-    int pressureMode() const;
+    inline int getPressureMode() const { return mPressureMode; }
     void setPressureMode(PrimaryFlightData::PressureMode newPressureMode);
 
-    int flightMode() const;
+    inline int getFlightMode() const { return mFlightMode; }
     void setFlightMode(PrimaryFlightData::FlightMode newFlightMode);
 
-    int speedMode() const;
+    inline int getSpeedMode() const { return mSpeedMode; }
     void setSpeedMode(PrimaryFlightData::SpeedMode newSpeedMode);
 
-    int lateralNavigationMode() const;
+    inline int getLateralNavigationMode() const { return mLateralNavigationMode; }
     void setLateralNavigationMode(PrimaryFlightData::LNAV newLateralNavigationMode);
 
-    int verticalNavigationMode() const;
+    inline int getVerticalNavigationMode() const { return mVerticalNavigationMode; }
     void setVerticalNavigationMode(PrimaryFlightData::VNAV newVerticalNavigationMode);
 
-    int courseDeviationIndicatorMode() const;
+    inline int getCourseDeviationIndicatorMode() const { return mCourseDeviationIndicatorMode; }
     void setCourseDeviationIndicatorMode(PrimaryFlightData::CDI newCourseDeviationIndicatorMode);
 
-    bool fdVisible() const;
+    inline bool getFdVisible() const { return mFdVisible; }
     void setFdVisible(bool newFdVisible);
 
-    bool ilsLOCVisible() const;
+    inline bool getIlsLOCVisible() const { return mIlsLOCVisible; }
     void setIlsLOCVisible(bool newIlsLOCVisible);
 
-    bool ilsGSVisible() const;
+    inline bool getIlsGSVisible() const { return mIlsGSVisible; }
     void setIlsGSVisible(bool newIlsGSVisible);
 
-    bool stall() const;
+    inline bool getStall() const { return mStall; }
     void setStall(bool newStall);
 
-    double leftTankFuel() const;
+    inline double getLeftTankFuel() const { return mLeftTankFuel; }
     void setLeftTankFuel(double newLeftTankFuel);
 
-    double rightTankFuel() const;
+    inline double getRightTankFuel() const {return mRightTankFuel; }
     void setRightTankFuel(double newRightTankFuel);
 
-    double egt() const;
+    inline double getEgt() const { return mEgt; }
     void setEgt(double newEgt);
 
-    double fuelFlow() const;
+    inline double getFuelFlow() const { return mFuelFlow; }
     void setFuelFlow(double newFuelFlow);
 
-    double engineTemperature() const;
+    inline double getEngineTemperature() const { return mEngineTemperature; }
     void setEngineTemperature(double newEngineTemperature);
 
-    double enginePressure() const;
+    inline double getEnginePressure() const { return mEnginePressure; }
     void setEnginePressure(double newEnginePressure);
 
-    double vac() const;
+    inline double getVac() const { return mVac; }
     void setVac(double newVac);
 
-    double amp() const;
+    inline double getAmp() const { return mAmp; }
     void setAmp(double newAmp);
 
-    double rpm() const;
+    inline double getRpm() const { return mRpm; }
     void setRpm(double newRpm);
 
 signals:
@@ -234,106 +236,100 @@ signals:
     void rpmChanged();
 
 private:
-    double mAngleOfAttack;
-    double mAngleOfSideSlip;
-    double mRoll;
-    double mPitch;
-    double mHeading;
-    double mSlipSkid;
-    double mTurnRate;
-    double mAirspeed;
-    double mMachNumber;
-    double mAltitude;
-    double mPressure;
-    double mClimbRate;
+    double mAngleOfAttack{0.0};
+    double mAngleOfSideSlip{0.0};
+    double mRoll{0.0};
+    double mPitch{0.0};
+    double mHeading{0.0};
+    double mSlipSkid{0.0};
+    double mTurnRate{0.0};
+    double mAirspeed{0.0};
+    double mMachNumber{0.0};
+    double mAltitude{0.0};
+    double mPressure{0.0};
+    double mClimbRate{0.0};
 
-    double mIlsLOC;
-    double mIlsGS;
-    double mFdRoll;
-    double mFdPitch;
-    double mAltitudeBug;
-    double mAirspeedBug;
-    double mHeadingBug;
-    double mCourse;
-    double mVorDeviation;
-    double mBearing;
-    double mDmeDistance;
+    double mIlsLOC{0.0};
+    double mIlsGS{0.0};
+    double mFdRoll{0.0};
+    double mFdPitch{0.0};
+    double mAltitudeBug{0.0};
+    double mAirspeedBug{0.0};
+    double mHeadingBug{0.0};
+    double mCourse{0.0};
+    double mVorDeviation{0.0};
+    double mBearing{0.0};
+    double mDmeDistance{0.0};
 
-    int mPressureMode;
-    int mFlightMode;
-    int mSpeedMode;
-    int mLateralNavigationMode;
-    int mVerticalNavigationMode;
-    int mCourseDeviationIndicatorMode;
+    int mPressureMode{0};
+    int mFlightMode{0};
+    int mSpeedMode{0};
+    int mLateralNavigationMode{0};
+    int mVerticalNavigationMode{0};
+    int mCourseDeviationIndicatorMode{0};
 
-    bool mIlsLOCVisible;
-    bool mIlsGSVisible;
-    bool mFdVisible;
-    bool mStall;
+    bool mIlsLOCVisible{false};
+    bool mIlsGSVisible{false};
+    bool mFdVisible{false};
+    bool mStall{false};
 
     // Misc
-    double mLeftTankFuel;
-    double mRightTankFuel;
-    double mEgt;
-    double mFuelFlow;
-    double mEngineTemperature;
-    double mEnginePressure;
-    double mVac;
-    double mAmp;
-    double mRpm;
+    double mLeftTankFuel{0.0};
+    double mRightTankFuel{0.0};
+    double mEgt{0.0};
+    double mFuelFlow{0.0};
+    double mEngineTemperature{0.0};
+    double mEnginePressure{0.0};
+    double mVac{0.0};
+    double mAmp{0.0};
+    double mRpm{0.0};
 
-    Q_PROPERTY(double angleOfAttack READ angleOfAttack NOTIFY angleOfAttackChanged)
-    Q_PROPERTY(double angleOfSideSlip READ angleOfSideSlip NOTIFY angleOfSideSlipChanged)
-    Q_PROPERTY(double roll READ roll NOTIFY rollChanged)
-    Q_PROPERTY(double pitch READ pitch NOTIFY pitchChanged)
-    Q_PROPERTY(double heading READ heading NOTIFY headingChanged)
-    Q_PROPERTY(double slipSkid READ slipSkid NOTIFY slipSkidChanged)
-    Q_PROPERTY(double turnRate READ turnRate NOTIFY turnRateChanged)
-    Q_PROPERTY(double airspeed READ airspeed NOTIFY airspeedChanged)
-    Q_PROPERTY(double machNumber READ machNumber NOTIFY machNumberChanged)
-    Q_PROPERTY(double altitude READ altitude NOTIFY altitudeChanged)
-    Q_PROPERTY(double pressure READ pressure NOTIFY pressureChanged)
-    Q_PROPERTY(double climbRate READ climbRate NOTIFY climbRateChanged)
+    Q_PROPERTY(double angleOfAttack READ getAngleOfAttack NOTIFY angleOfAttackChanged)
+    Q_PROPERTY(double angleOfSideSlip READ getAngleOfSideSlip NOTIFY angleOfSideSlipChanged)
+    Q_PROPERTY(double roll READ getRoll NOTIFY rollChanged)
+    Q_PROPERTY(double pitch READ getPitch NOTIFY pitchChanged)
+    Q_PROPERTY(double heading READ getHeading NOTIFY headingChanged)
+    Q_PROPERTY(double slipSkid READ getSlipSkid NOTIFY slipSkidChanged)
+    Q_PROPERTY(double turnRate READ getTurnRate NOTIFY turnRateChanged)
+    Q_PROPERTY(double airspeed READ getAirspeed NOTIFY airspeedChanged)
+    Q_PROPERTY(double machNumber READ getMachNumber NOTIFY machNumberChanged)
+    Q_PROPERTY(double altitude READ getAltitude NOTIFY altitudeChanged)
+    Q_PROPERTY(double pressure READ getPressure NOTIFY pressureChanged)
+    Q_PROPERTY(double climbRate READ getClimbRate NOTIFY climbRateChanged)
 
-    Q_PROPERTY(double ilsLOC READ ilsLOC NOTIFY ilsLOCChanged)
-    Q_PROPERTY(double ilsGS READ ilsGS NOTIFY ilsGSChanged)
-    Q_PROPERTY(double fdRoll READ fdRoll NOTIFY fdRollChanged)
-    Q_PROPERTY(double fdPitch READ fdPitch NOTIFY fdPitchChanged)
-    Q_PROPERTY(double altitudeBug READ altitudeBug NOTIFY altitudeBugChanged)
-    Q_PROPERTY(double airspeedBug READ airspeedBug NOTIFY airspeedBugChanged)
-    Q_PROPERTY(double headingBug READ headingBug NOTIFY headingBugChanged)
-    Q_PROPERTY(double course READ course NOTIFY courseChanged)
-    Q_PROPERTY(double vorDeviation READ vorDeviation NOTIFY vorDeviationChanged)
-    Q_PROPERTY(double bearing READ bearing NOTIFY bearingChanged)
-    Q_PROPERTY(double dmeDistance READ dmeDistance NOTIFY dmeDistanceChanged)
+    Q_PROPERTY(double ilsLOC READ getIlsLOC NOTIFY ilsLOCChanged)
+    Q_PROPERTY(double ilsGS READ getIlsGS NOTIFY ilsGSChanged)
+    Q_PROPERTY(double fdRoll READ getFdRoll NOTIFY fdRollChanged)
+    Q_PROPERTY(double fdPitch READ getFdPitch NOTIFY fdPitchChanged)
+    Q_PROPERTY(double altitudeBug READ getAltitudeBug NOTIFY altitudeBugChanged)
+    Q_PROPERTY(double airspeedBug READ getAirspeedBug NOTIFY airspeedBugChanged)
+    Q_PROPERTY(double headingBug READ getHeadingBug NOTIFY headingBugChanged)
+    Q_PROPERTY(double course READ getCourse NOTIFY courseChanged)
+    Q_PROPERTY(double vorDeviation READ getVorDeviation NOTIFY vorDeviationChanged)
+    Q_PROPERTY(double bearing READ getBearing NOTIFY bearingChanged)
+    Q_PROPERTY(double dmeDistance READ getDmeDistance NOTIFY dmeDistanceChanged)
 
-    Q_PROPERTY(int pressureMode READ pressureMode NOTIFY pressureModeChanged)
-    Q_PROPERTY(int flightMode READ flightMode NOTIFY flightModeChanged)
-    Q_PROPERTY(int speedMode READ speedMode NOTIFY speedModeChanged)
-    Q_PROPERTY(
-        int lateralNavigationMode READ lateralNavigationMode NOTIFY lateralNavigationModeChanged)
-    Q_PROPERTY(
-        int verticalNavigationMode READ verticalNavigationMode NOTIFY verticalNavigationModeChanged)
-    Q_PROPERTY(int courseDeviationIndicatorMode READ courseDeviationIndicatorMode NOTIFY
-                   courseDeviationIndicatorModeChanged)
+    Q_PROPERTY(int pressureMode READ getPressureMode NOTIFY pressureModeChanged)
+    Q_PROPERTY(int flightMode READ getFlightMode NOTIFY flightModeChanged)
+    Q_PROPERTY(int speedMode READ getSpeedMode NOTIFY speedModeChanged)
+    Q_PROPERTY(int lateralNavigationMode READ getLateralNavigationMode NOTIFY lateralNavigationModeChanged)
+    Q_PROPERTY(int verticalNavigationMode READ getVerticalNavigationMode NOTIFY verticalNavigationModeChanged)
+    Q_PROPERTY(int courseDeviationIndicatorMode READ getCourseDeviationIndicatorMode NOTIFY courseDeviationIndicatorModeChanged)
 
-    Q_PROPERTY(bool ilsLOCVisible READ ilsLOCVisible NOTIFY ilsLOCVisibleChanged)
-    Q_PROPERTY(bool ilsGSVisible READ ilsGSVisible NOTIFY ilsGSVisibleChanged)
-    Q_PROPERTY(bool stall READ stall NOTIFY stallChanged)
-    Q_PROPERTY(bool fdVisible READ fdVisible NOTIFY fdVisibleChanged)
+    Q_PROPERTY(bool ilsLOCVisible READ getIlsLOCVisible NOTIFY ilsLOCVisibleChanged)
+    Q_PROPERTY(bool ilsGSVisible READ getIlsGSVisible NOTIFY ilsGSVisibleChanged)
+    Q_PROPERTY(bool stall READ getStall NOTIFY stallChanged)
+    Q_PROPERTY(bool fdVisible READ getFdVisible NOTIFY fdVisibleChanged)
 
-    Q_PROPERTY(double leftTankFuel READ leftTankFuel WRITE setLeftTankFuel NOTIFY leftTankFuelChanged)
-    Q_PROPERTY(
-        double rightTankFuel READ rightTankFuel WRITE setRightTankFuel NOTIFY rightTankFuelChanged)
-    Q_PROPERTY(double egt READ egt WRITE setEgt NOTIFY egtChanged)
-    Q_PROPERTY(double fuelFlow READ fuelFlow WRITE setFuelFlow NOTIFY fuelFlowChanged)
-    Q_PROPERTY(double engineTemperature READ engineTemperature WRITE setEngineTemperature NOTIFY
-                   engineTemperatureChanged)
-    Q_PROPERTY(double enginePressure READ enginePressure WRITE setEnginePressure NOTIFY
-                   enginePressureChanged)
-    Q_PROPERTY(double vac READ vac WRITE setVac NOTIFY vacChanged)
-    Q_PROPERTY(double amp READ amp WRITE setAmp NOTIFY ampChanged)
-    Q_PROPERTY(double rpm READ rpm WRITE setRpm NOTIFY rpmChanged)
+    Q_PROPERTY(double leftTankFuel READ getLeftTankFuel WRITE setLeftTankFuel NOTIFY leftTankFuelChanged)
+    Q_PROPERTY(double rightTankFuel READ getRightTankFuel WRITE setRightTankFuel NOTIFY rightTankFuelChanged)
+    Q_PROPERTY(double egt READ getEgt WRITE setEgt NOTIFY egtChanged)
+    Q_PROPERTY(double fuelFlow READ getFuelFlow WRITE setFuelFlow NOTIFY fuelFlowChanged)
+    Q_PROPERTY(double engineTemperature READ getEngineTemperature WRITE setEngineTemperature NOTIFY engineTemperatureChanged)
+    Q_PROPERTY(double enginePressure READ getEnginePressure WRITE setEnginePressure NOTIFY enginePressureChanged)
+    Q_PROPERTY(double vac READ getVac WRITE setVac NOTIFY vacChanged)
+    Q_PROPERTY(double amp READ getAmp WRITE setAmp NOTIFY ampChanged)
+    Q_PROPERTY(double rpm READ getRpm WRITE setRpm NOTIFY rpmChanged)
 };
 
 #endif // PRIMARYFLIGHTDATA_H

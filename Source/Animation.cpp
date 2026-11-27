@@ -32,7 +32,7 @@ void Animation::update()
     mPfd->setAltitude(-5000.0 * std::cos(mPlayTime / 40.0) + 5000.0);
     mPfd->setPressure(2.0 * std::sin(mPlayTime / 20.0) + 30.0);
     mPfd->setClimbRate(6 * std::sin(mPlayTime / 20.0));
-    mPfd->setMachNumber(mPfd->airspeed() / 650.0);
+    mPfd->setMachNumber(mPfd->getAirspeed() / 650.0);
     mPfd->setHeadingBug(-360.0 * std::sin(mPlayTime / 40.0));
     mPfd->setCourse(360.0 * std::sin(mPlayTime / 20.0));
     mPfd->setVorDeviation(1.0 * std::sin(mPlayTime / 20.0));

@@ -9,8 +9,10 @@
 class Animation : public QObject
 {
     Q_OBJECT
+    Q_DISABLE_COPY_MOVE(Animation)
 public:
     explicit Animation(QObject *parent = nullptr);
+    virtual ~Animation() override = default;
 
     void setPfd(PrimaryFlightData *newPfd);
 

@@ -4,53 +4,8 @@
 
 PrimaryFlightData::PrimaryFlightData(QObject *parent)
     : QObject(parent)
-    , mAngleOfAttack(0)
-    , mAngleOfSideSlip(0)
-    , mRoll(0)
-    , mPitch(0)
-    , mHeading(0)
-    , mSlipSkid(0)
-    , mTurnRate(0)
-    , mAirspeed(0)
-    , mMachNumber(0)
-    , mAltitude(0)
-    , mPressure(28)
-    , mClimbRate(0)
-    , mIlsLOC(0)
-    , mIlsGS(0)
-    , mFdRoll(0)
-    , mFdPitch(0)
-    , mAltitudeBug(0)
-    , mAirspeedBug(0)
-    , mHeadingBug(0)
-    , mCourse(0)
-    , mVorDeviation(0)
-    , mBearing(0)
-    , mDmeDistance(0)
-    , mPressureMode(0)
-    , mFlightMode(0)
-    , mSpeedMode(0)
-    , mLateralNavigationMode(0)
-    , mVerticalNavigationMode(0)
-    , mCourseDeviationIndicatorMode(0)
-    , mIlsLOCVisible(false)
-    , mIlsGSVisible(false)
-    , mFdVisible(false)
-    , mStall(false)
-    , mLeftTankFuel(0)
-    , mRightTankFuel(0)
-    , mEgt(0)
-    , mFuelFlow(0)
-    , mEngineTemperature(0)
-    , mEnginePressure(0)
-    , mVac(0)
-    , mAmp(0)
-    , mRpm(0)
-{}
-
-double PrimaryFlightData::angleOfAttack() const
 {
-    return mAngleOfAttack;
+
 }
 
 void PrimaryFlightData::setAngleOfAttack(double newAngleOfAttack)
@@ -67,11 +22,6 @@ void PrimaryFlightData::setAngleOfAttack(double newAngleOfAttack)
     emit angleOfAttackChanged();
 }
 
-double PrimaryFlightData::angleOfSideSlip() const
-{
-    return mAngleOfSideSlip;
-}
-
 void PrimaryFlightData::setAngleOfSideSlip(double newAngleOfSideSlip)
 {
     if (std::isnan(newAngleOfSideSlip) || qFuzzyCompare(mAngleOfSideSlip, newAngleOfSideSlip))
@@ -84,11 +34,6 @@ void PrimaryFlightData::setAngleOfSideSlip(double newAngleOfSideSlip)
 
     mAngleOfSideSlip = newAngleOfSideSlip;
     emit angleOfSideSlipChanged();
-}
-
-double PrimaryFlightData::roll() const
-{
-    return mRoll;
 }
 
 void PrimaryFlightData::setRoll(double newRoll)
@@ -105,11 +50,6 @@ void PrimaryFlightData::setRoll(double newRoll)
     emit rollChanged();
 }
 
-double PrimaryFlightData::pitch() const
-{
-    return mPitch;
-}
-
 void PrimaryFlightData::setPitch(double newPitch)
 {
     if (std::isnan(newPitch) || qFuzzyCompare(mPitch, newPitch))
@@ -122,11 +62,6 @@ void PrimaryFlightData::setPitch(double newPitch)
 
     mPitch = newPitch;
     emit pitchChanged();
-}
-
-double PrimaryFlightData::heading() const
-{
-    return mHeading;
 }
 
 void PrimaryFlightData::setHeading(double newHeading)
@@ -143,11 +78,6 @@ void PrimaryFlightData::setHeading(double newHeading)
     emit headingChanged();
 }
 
-double PrimaryFlightData::slipSkid() const
-{
-    return mSlipSkid;
-}
-
 void PrimaryFlightData::setSlipSkid(double newSlipSkid)
 {
     if (std::isnan(newSlipSkid) || qFuzzyCompare(mSlipSkid, newSlipSkid))
@@ -160,11 +90,6 @@ void PrimaryFlightData::setSlipSkid(double newSlipSkid)
 
     mSlipSkid = newSlipSkid;
     emit slipSkidChanged();
-}
-
-double PrimaryFlightData::turnRate() const
-{
-    return mTurnRate;
 }
 
 void PrimaryFlightData::setTurnRate(double newTurnRate)
@@ -181,11 +106,6 @@ void PrimaryFlightData::setTurnRate(double newTurnRate)
     emit turnRateChanged();
 }
 
-double PrimaryFlightData::airspeed() const
-{
-    return mAirspeed;
-}
-
 void PrimaryFlightData::setAirspeed(double newAirspeed)
 {
     if (std::isnan(newAirspeed) || qFuzzyCompare(mAirspeed, newAirspeed))
@@ -198,11 +118,6 @@ void PrimaryFlightData::setAirspeed(double newAirspeed)
 
     mAirspeed = newAirspeed;
     emit airspeedChanged();
-}
-
-double PrimaryFlightData::machNumber() const
-{
-    return mMachNumber;
 }
 
 void PrimaryFlightData::setMachNumber(double newMachNumber)
@@ -219,11 +134,6 @@ void PrimaryFlightData::setMachNumber(double newMachNumber)
     emit machNumberChanged();
 }
 
-double PrimaryFlightData::altitude() const
-{
-    return mAltitude;
-}
-
 void PrimaryFlightData::setAltitude(double newAltitude)
 {
     if (std::isnan(newAltitude) || qFuzzyCompare(mAltitude, newAltitude))
@@ -236,11 +146,6 @@ void PrimaryFlightData::setAltitude(double newAltitude)
 
     mAltitude = newAltitude;
     emit altitudeChanged();
-}
-
-double PrimaryFlightData::pressure() const
-{
-    return mPressure;
 }
 
 void PrimaryFlightData::setPressure(double newPressure)
@@ -257,11 +162,6 @@ void PrimaryFlightData::setPressure(double newPressure)
     emit pressureChanged();
 }
 
-double PrimaryFlightData::climbRate() const
-{
-    return mClimbRate;
-}
-
 void PrimaryFlightData::setClimbRate(double newClimbRate)
 {
     if (std::isnan(newClimbRate) || qFuzzyCompare(mClimbRate, newClimbRate))
@@ -274,11 +174,6 @@ void PrimaryFlightData::setClimbRate(double newClimbRate)
 
     mClimbRate = newClimbRate;
     emit climbRateChanged();
-}
-
-double PrimaryFlightData::ilsLOC() const
-{
-    return mIlsLOC;
 }
 
 void PrimaryFlightData::setIlsLOC(double newIlsLOC)
@@ -295,11 +190,6 @@ void PrimaryFlightData::setIlsLOC(double newIlsLOC)
     emit ilsLOCChanged();
 }
 
-double PrimaryFlightData::ilsGS() const
-{
-    return mIlsGS;
-}
-
 void PrimaryFlightData::setIlsGS(double newIlsGS)
 {
     if (std::isnan(newIlsGS) || qFuzzyCompare(mIlsGS, newIlsGS))
@@ -312,11 +202,6 @@ void PrimaryFlightData::setIlsGS(double newIlsGS)
 
     mIlsGS = newIlsGS;
     emit ilsGSChanged();
-}
-
-double PrimaryFlightData::fdRoll() const
-{
-    return mFdRoll;
 }
 
 void PrimaryFlightData::setFdRoll(double newFdRoll)
@@ -333,11 +218,6 @@ void PrimaryFlightData::setFdRoll(double newFdRoll)
     emit fdRollChanged();
 }
 
-double PrimaryFlightData::fdPitch() const
-{
-    return mFdPitch;
-}
-
 void PrimaryFlightData::setFdPitch(double newFdPitch)
 {
     if (std::isnan(newFdPitch) || qFuzzyCompare(mFdPitch, newFdPitch))
@@ -350,11 +230,6 @@ void PrimaryFlightData::setFdPitch(double newFdPitch)
 
     mFdPitch = newFdPitch;
     emit fdPitchChanged();
-}
-
-double PrimaryFlightData::altitudeBug() const
-{
-    return mAltitudeBug;
 }
 
 void PrimaryFlightData::setAltitudeBug(double newAltitudeBug)
@@ -371,11 +246,6 @@ void PrimaryFlightData::setAltitudeBug(double newAltitudeBug)
     emit altitudeBugChanged();
 }
 
-double PrimaryFlightData::airspeedBug() const
-{
-    return mAirspeedBug;
-}
-
 void PrimaryFlightData::setAirspeedBug(double newAirspeedBug)
 {
     if (std::isnan(newAirspeedBug) || qFuzzyCompare(mAirspeedBug, newAirspeedBug))
@@ -388,11 +258,6 @@ void PrimaryFlightData::setAirspeedBug(double newAirspeedBug)
 
     mAirspeedBug = newAirspeedBug;
     emit airspeedBugChanged();
-}
-
-double PrimaryFlightData::headingBug() const
-{
-    return mHeadingBug;
 }
 
 void PrimaryFlightData::setHeadingBug(double newHeadingBug)
@@ -409,11 +274,6 @@ void PrimaryFlightData::setHeadingBug(double newHeadingBug)
     emit headingBugChanged();
 }
 
-double PrimaryFlightData::course() const
-{
-    return mCourse;
-}
-
 void PrimaryFlightData::setCourse(double newCourse)
 {
     if (std::isnan(newCourse) || qFuzzyCompare(mCourse, newCourse))
@@ -426,11 +286,6 @@ void PrimaryFlightData::setCourse(double newCourse)
 
     mCourse = newCourse;
     emit courseChanged();
-}
-
-double PrimaryFlightData::vorDeviation() const
-{
-    return mVorDeviation;
 }
 
 void PrimaryFlightData::setVorDeviation(double newVorDeviation)
@@ -447,11 +302,6 @@ void PrimaryFlightData::setVorDeviation(double newVorDeviation)
     emit vorDeviationChanged();
 }
 
-double PrimaryFlightData::bearing() const
-{
-    return mBearing;
-}
-
 void PrimaryFlightData::setBearing(double newBearing)
 {
     if (std::isnan(newBearing) || qFuzzyCompare(mBearing, newBearing))
@@ -466,11 +316,6 @@ void PrimaryFlightData::setBearing(double newBearing)
     emit bearingChanged();
 }
 
-double PrimaryFlightData::dmeDistance() const
-{
-    return mDmeDistance;
-}
-
 void PrimaryFlightData::setDmeDistance(double newDmeDistance)
 {
     if (std::isnan(newDmeDistance) || qFuzzyCompare(mDmeDistance, newDmeDistance))
@@ -478,11 +323,6 @@ void PrimaryFlightData::setDmeDistance(double newDmeDistance)
 
     mDmeDistance = std::abs(newDmeDistance);
     emit dmeDistanceChanged();
-}
-
-int PrimaryFlightData::pressureMode() const
-{
-    return mPressureMode;
 }
 
 void PrimaryFlightData::setPressureMode(PrimaryFlightData::PressureMode newPressureMode)
@@ -493,22 +333,12 @@ void PrimaryFlightData::setPressureMode(PrimaryFlightData::PressureMode newPress
     emit pressureModeChanged();
 }
 
-int PrimaryFlightData::flightMode() const
-{
-    return mFlightMode;
-}
-
 void PrimaryFlightData::setFlightMode(PrimaryFlightData::FlightMode newFlightMode)
 {
     if (mFlightMode == (int) newFlightMode)
         return;
     mFlightMode = (int) newFlightMode;
     emit flightModeChanged();
-}
-
-int PrimaryFlightData::speedMode() const
-{
-    return mSpeedMode;
 }
 
 void PrimaryFlightData::setSpeedMode(PrimaryFlightData::SpeedMode newSpeedMode)
@@ -519,22 +349,12 @@ void PrimaryFlightData::setSpeedMode(PrimaryFlightData::SpeedMode newSpeedMode)
     emit speedModeChanged();
 }
 
-int PrimaryFlightData::lateralNavigationMode() const
-{
-    return mLateralNavigationMode;
-}
-
 void PrimaryFlightData::setLateralNavigationMode(PrimaryFlightData::LNAV newLateralNavigationMode)
 {
     if (mLateralNavigationMode == (int) newLateralNavigationMode)
         return;
     mLateralNavigationMode = (int) newLateralNavigationMode;
     emit lateralNavigationModeChanged();
-}
-
-int PrimaryFlightData::verticalNavigationMode() const
-{
-    return mVerticalNavigationMode;
 }
 
 void PrimaryFlightData::setVerticalNavigationMode(PrimaryFlightData::VNAV newVerticalNavigationMode)
@@ -545,22 +365,12 @@ void PrimaryFlightData::setVerticalNavigationMode(PrimaryFlightData::VNAV newVer
     emit verticalNavigationModeChanged();
 }
 
-int PrimaryFlightData::courseDeviationIndicatorMode() const
-{
-    return mCourseDeviationIndicatorMode;
-}
-
 void PrimaryFlightData::setCourseDeviationIndicatorMode(PrimaryFlightData::CDI newCourseDeviationIndicatorMode)
 {
     if (mCourseDeviationIndicatorMode == (int) newCourseDeviationIndicatorMode)
         return;
     mCourseDeviationIndicatorMode = (int) newCourseDeviationIndicatorMode;
     emit courseDeviationIndicatorModeChanged();
-}
-
-bool PrimaryFlightData::ilsLOCVisible() const
-{
-    return mIlsLOCVisible;
 }
 
 void PrimaryFlightData::setIlsLOCVisible(bool newIlsLOCVisible)
@@ -571,22 +381,12 @@ void PrimaryFlightData::setIlsLOCVisible(bool newIlsLOCVisible)
     emit ilsLOCVisibleChanged();
 }
 
-bool PrimaryFlightData::ilsGSVisible() const
-{
-    return mIlsGSVisible;
-}
-
 void PrimaryFlightData::setIlsGSVisible(bool newIlsGSVisible)
 {
     if (mIlsGSVisible == newIlsGSVisible)
         return;
     mIlsGSVisible = newIlsGSVisible;
     emit ilsGSVisibleChanged();
-}
-
-bool PrimaryFlightData::fdVisible() const
-{
-    return mFdVisible;
 }
 
 void PrimaryFlightData::setFdVisible(bool newFdVisible)
@@ -597,22 +397,12 @@ void PrimaryFlightData::setFdVisible(bool newFdVisible)
     emit fdVisibleChanged();
 }
 
-bool PrimaryFlightData::stall() const
-{
-    return mStall;
-}
-
 void PrimaryFlightData::setStall(bool newStall)
 {
     if (mStall == newStall)
         return;
     mStall = newStall;
     emit stallChanged();
-}
-
-double PrimaryFlightData::leftTankFuel() const
-{
-    return mLeftTankFuel;
 }
 
 void PrimaryFlightData::setLeftTankFuel(double newLeftTankFuel)
@@ -623,22 +413,12 @@ void PrimaryFlightData::setLeftTankFuel(double newLeftTankFuel)
     emit leftTankFuelChanged();
 }
 
-double PrimaryFlightData::rightTankFuel() const
-{
-    return mRightTankFuel;
-}
-
 void PrimaryFlightData::setRightTankFuel(double newRightTankFuel)
 {
     if (std::isnan(newRightTankFuel) || qFuzzyCompare(mRightTankFuel, newRightTankFuel))
         return;
     mRightTankFuel = newRightTankFuel;
     emit rightTankFuelChanged();
-}
-
-double PrimaryFlightData::egt() const
-{
-    return mEgt;
 }
 
 void PrimaryFlightData::setEgt(double newEgt)
@@ -649,22 +429,12 @@ void PrimaryFlightData::setEgt(double newEgt)
     emit egtChanged();
 }
 
-double PrimaryFlightData::fuelFlow() const
-{
-    return mFuelFlow;
-}
-
 void PrimaryFlightData::setFuelFlow(double newFuelFlow)
 {
     if (std::isnan(newFuelFlow) || qFuzzyCompare(mFuelFlow, newFuelFlow))
         return;
     mFuelFlow = newFuelFlow;
     emit fuelFlowChanged();
-}
-
-double PrimaryFlightData::engineTemperature() const
-{
-    return mEngineTemperature;
 }
 
 void PrimaryFlightData::setEngineTemperature(double newEngineTemperature)
@@ -675,22 +445,12 @@ void PrimaryFlightData::setEngineTemperature(double newEngineTemperature)
     emit engineTemperatureChanged();
 }
 
-double PrimaryFlightData::enginePressure() const
-{
-    return mEnginePressure;
-}
-
 void PrimaryFlightData::setEnginePressure(double newEnginePressure)
 {
     if (std::isnan(newEnginePressure) || qFuzzyCompare(mEnginePressure, newEnginePressure))
         return;
     mEnginePressure = newEnginePressure;
     emit enginePressureChanged();
-}
-
-double PrimaryFlightData::vac() const
-{
-    return mVac;
 }
 
 void PrimaryFlightData::setVac(double newVac)
@@ -701,22 +461,12 @@ void PrimaryFlightData::setVac(double newVac)
     emit vacChanged();
 }
 
-double PrimaryFlightData::amp() const
-{
-    return mAmp;
-}
-
 void PrimaryFlightData::setAmp(double newAmp)
 {
     if (std::isnan(newAmp) || qFuzzyCompare(mAmp, newAmp))
         return;
     mAmp = newAmp;
     emit ampChanged();
-}
-
-double PrimaryFlightData::rpm() const
-{
-    return mRpm;
 }
 
 void PrimaryFlightData::setRpm(double newRpm)
