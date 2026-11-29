@@ -1,5 +1,4 @@
-#ifndef PRIMARYFLIGHTDATA_H
-#define PRIMARYFLIGHTDATA_H
+#pragma once
 
 #include <QObject>
 
@@ -236,30 +235,30 @@ signals:
     void rpmChanged();
 
 private:
-    double mAngleOfAttack{0.0};
-    double mAngleOfSideSlip{0.0};
-    double mRoll{0.0};
-    double mPitch{0.0};
-    double mHeading{0.0};
-    double mSlipSkid{0.0};
-    double mTurnRate{0.0};
-    double mAirspeed{0.0};
-    double mMachNumber{0.0};
-    double mAltitude{0.0};
-    double mPressure{0.0};
-    double mClimbRate{0.0};
+    double mAngleOfAttack{0.0}; //
+    double mAngleOfSideSlip{0.0}; //
+    double mRoll{0.0}; //
+    double mPitch{0.0}; //
+    double mHeading{0.0}; //
+    double mSlipSkid{0.0}; //
+    double mTurnRate{0.0}; //
+    double mAirspeed{0.0}; //
+    double mMachNumber{0.0}; //
+    double mAltitude{0.0}; //
+    double mPressure{0.0}; //
+    double mClimbRate{0.0}; //
 
-    double mIlsLOC{0.0};
-    double mIlsGS{0.0};
-    double mFdRoll{0.0};
-    double mFdPitch{0.0};
-    double mAltitudeBug{0.0};
-    double mAirspeedBug{0.0};
-    double mHeadingBug{0.0};
-    double mCourse{0.0};
-    double mVorDeviation{0.0};
-    double mBearing{0.0};
-    double mDmeDistance{0.0};
+    double mIlsLOC{0.0}; //
+    double mIlsGS{0.0}; //
+    double mFdRoll{0.0}; //
+    double mFdPitch{0.0}; //
+    double mAltitudeBug{0.0}; //
+    double mAirspeedBug{0.0}; //
+    double mHeadingBug{0.0}; //
+    double mCourse{0.0}; //
+    double mVorDeviation{0.0}; //
+    double mBearing{0.0}; //
+    double mDmeDistance{0.0}; //
 
     int mPressureMode{0};
     int mFlightMode{0};
@@ -268,10 +267,10 @@ private:
     int mVerticalNavigationMode{0};
     int mCourseDeviationIndicatorMode{0};
 
-    bool mIlsLOCVisible{false};
-    bool mIlsGSVisible{false};
-    bool mFdVisible{false};
-    bool mStall{false};
+    bool mIlsLOCVisible{false}; //
+    bool mIlsGSVisible{false}; //
+    bool mFdVisible{false}; //
+    bool mStall{false}; //
 
     // Misc
     double mLeftTankFuel{0.0};
@@ -331,5 +330,3 @@ private:
     Q_PROPERTY(double amp READ getAmp WRITE setAmp NOTIFY ampChanged)
     Q_PROPERTY(double rpm READ getRpm WRITE setRpm NOTIFY rpmChanged)
 };
-
-#endif // PRIMARYFLIGHTDATA_H

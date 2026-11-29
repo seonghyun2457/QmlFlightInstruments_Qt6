@@ -1,5 +1,4 @@
-#ifndef ANIMATION_H
-#define ANIMATION_H
+#pragma once
 
 #include "PrimaryFlightData.h"
 
@@ -26,5 +25,3 @@ private:
     double mPlayTime;
     quint64 mPreviousTime;
 };
-
-#endif // ANIMATION_H

@@ -115,6 +115,26 @@ qt_add_qml_module(${PROJECT_NAME}
         Source/PrimaryFlightData.h
         Source/Animation.cpp
         Source/Animation.h
+        Source/AirspeedIndicator.h
+        Source/AirspeedIndicator.cpp
+        Source/Altimeter.h
+        Source/Altimeter.cpp
+        Source/AttitudeIndicator.h
+        Source/AttitudeIndicator.cpp
+        Source/ElectronicAttitudeDirectorIndicator.h
+        Source/ElectronicAttitudeDirectorIndicator.cpp
+        Source/ElectronicHorizontalSituationIndicator.h
+        Source/ElectronicHorizontalSituationIndicator.cpp
+        Source/HeadingIndicator.h
+        Source/HeadingIndicator.cpp
+        Source/PrimaryFlightData.h
+        Source/PrimaryFlightData.cpp
+        Source/TurnCoordinator.h
+        Source/TurnCoordinator.cpp
+        Source/VerticalSpeedIndicator.h
+        Source/VerticalSpeedIndicator.cpp
+        Source/ElectronicFlightInstrumentSystem.h
+        Source/ElectronicFlightInstrumentSystem.cpp
 )
 
 # Images and fonts keep their old paths (qrc:/Resources/...), which the QML
